@@ -345,12 +345,14 @@ transform:scale(0.8);
 #home_layer_1 {
   max-width: 100%;
   width: 100%;
-  
-  /* centering */
-  /* padding-top: 100px;*/
-  margin: 0 auto;
-
   line-height: 1.6;
+  position: relative;
+  /* centering */
+  padding-top: 0px;
+  margin: 0 auto;
+  /* background */
+  color: #111111;
+  background-color: #FFFFFF;
 }
 
 #home_layer_1 h1 {
@@ -359,7 +361,7 @@ transform:scale(0.8);
   margin-bottom: 20px;
 }
 #home_layer_1 p {
-  text-align: center;
+  text-align: justify;
   font-size: 1.5rem;
 }
 #home_layer_2 {
