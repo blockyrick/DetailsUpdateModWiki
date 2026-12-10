@@ -77,13 +77,13 @@ p.evidenziato {
 
 /* --- 4. LINK --- */
 a {
-  color: #ffcf00;
+  color: #2BC72B;
   text-decoration: none;
 }
 
 a:hover {
-  color: #ffcf00;
-  text-decoration: underline;
+  color: #e74c3c;
+  text-decoration: none;
 }
 /* --- CENTER BOX --- */
 .elements_centered {
