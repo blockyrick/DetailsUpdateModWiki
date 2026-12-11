@@ -364,6 +364,38 @@ transform:scale(0.8);
   text-align: justify;
   font-size: 1.5rem;
 }
+.h_container {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+.h_container h2 {
+  text-align: left;
+  /* font-size: 3rem; */
+  margin-bottom: 20px;
+}
+.h_container h3{
+  text-align: left;
+  /* font-size: 3rem; */
+  font-weight: 500;
+  font-style: oblique;
+  margin-bottom: 20px;
+  margin-top: 0px;
+}
+.h_container h4{
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  margin-top: 0px;
+}
+.h_container p {
+  text-align: justify;
+  text-justify: inter-word;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
 #home_layer_2 {
   max-width: 100%;
   width: 100%;
